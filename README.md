@@ -5,12 +5,6 @@
 
 <h2 align="left">👩‍💻  About Me</h2>
 
-###
-
-<h4 align="left">I am a passionate Frontend Developer . I am expertised in C, Javascript, Tailwind CSS, React JS ,node JS, Express JS. But i am passionate about Tailwind CSS and React JS . I am learning everyday for my better improvement .</h4>
-
-###
-
 <h2 align="left">Current Activities</h2>
 
 ###
