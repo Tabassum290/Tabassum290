@@ -2,14 +2,6 @@
   <img height="500" width="1000" src="https://i.ibb.co.com/0jbZFrnt/Tabassum-Binta-Saiful.png"  />
 </div>
 
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Tabassum290.Tabassum290&"  />
-</div>
-
-###
-
 <h1 align="center">Hey there 👋... I am Tabassum Binta Saiful</h1>
 
 ###
