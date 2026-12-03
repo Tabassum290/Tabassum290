@@ -3,16 +3,6 @@
 
 ###
 
-<h2 align="left">👩‍💻  About Me</h2>
-
-<h2 align="left">Current Activities</h2>
-
-###
-
-<p align="left">- 📚 I'm learning Java</p>
-
-###
-
 <h2 align="center">🛠 Skills</h2>
 
 ###
